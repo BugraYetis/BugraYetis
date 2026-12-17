@@ -156,7 +156,7 @@ const bugra: Developer = {
 <a href="https://bugrayetis.github.io/normal-mod#proje-protocol"><img src="https://img.shields.io/badge/⚖️_Protocol-Offline_Hayatta_Kalma-43e97b?style=for-the-badge" /></a>
 <a href="https://bugrayetis.github.io/normal-mod#proje-cemtv"><img src="https://img.shields.io/badge/🚐_Cem_Ecevit_TV-Karavan_&_Kamp-ff6584?style=for-the-badge" /></a>
 <a href="https://bugrayetis.github.io/normal-mod#proje-hobbyshare"><img src="https://img.shields.io/badge/🎨_HobbyShare-Hobi_&_Sosyalleşme-6c63ff?style=for-the-badge" /></a>
-<a href="https://bugrayetis.github.io/normal-mod#proje-photobooth"><img src="https://img.shields.io/badge/📸_Photobooth-iPad_Fotoğraf_Kabini-43e97b?style=for-the-badge" /></a>
+<a href="https://bugrayetis.github.io/normal-mod#proje-photobooth"><img src="https://img.shields.io/badge/📸_Photobooth_v2-iPad_Fotoğraf_Kabini-43e97b?style=for-the-badge" /></a>
 <a href="https://bugrayetis.github.io/normal-mod#proje-evolving-ball"><img src="https://img.shields.io/badge/⚽_Evolving_Ball-Hyper_Casual_Oyun-ff6584?style=for-the-badge" /></a>
 <a href="https://bugrayetis.github.io/normal-mod#proje-pc-oyunu"><img src="https://img.shields.io/badge/🏠_Ev_Kurma_Oyunu-Co--op_PC_·_Yapımda-6c63ff?style=for-the-badge" /></a>
 <a href="https://bugrayetis.github.io/normal-mod#proje-yapay-zeka-ofis-otomasyonu"><img src="https://img.shields.io/badge/🤖_AI_Ofis_Otomasyonu-Mobil_Kontrol_·_Yapımda-43e97b?style=for-the-badge" /></a>
@@ -175,6 +175,9 @@ const bugra: Developer = {
 
 ### Yeni Eklenenler
 
+<a href="https://bugrayetis.github.io/normal-mod#proje-chimp"><img src="https://img.shields.io/badge/🐵_Chimp_Mailer-PDF'ten_Mail_Otomasyonu-6c63ff?style=for-the-badge" /></a>
+<a href="https://bugrayetis.github.io/normal-mod#proje-event-studio"><img src="https://img.shields.io/badge/📸_Event_Studio-AI_Fotoğraf_Otomasyonu_·_Yapımda-ff6584?style=for-the-badge" /></a>
+<a href="https://bugrayetis.github.io/normal-mod#proje-mae-panel"><img src="https://img.shields.io/badge/📊_MAE_Ziyaretçi_Paneli-Site_Analizi-43e97b?style=for-the-badge" /></a>
 <a href="https://bugrayetis.github.io/normal-mod#proje-base"><img src="https://img.shields.io/badge/🛡️_BASE-Three.js_Savunma_Sanayii-ff6584?style=for-the-badge" /></a>
 <a href="https://bugrayetis.github.io/normal-mod#proje-alyans-logistics"><img src="https://img.shields.io/badge/🚢_Alyans_Logistics-GSAP_Kurumsal-6c63ff?style=for-the-badge" /></a>
 <a href="https://bugrayetis.github.io/normal-mod#proje-nomia"><img src="https://img.shields.io/badge/☕_Nomia-Kahve_E--Ticaret-43e97b?style=for-the-badge" /></a>
