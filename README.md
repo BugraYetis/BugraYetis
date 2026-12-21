@@ -64,10 +64,11 @@ const bugra: Developer = {
 ### 🔥 Şu Anda
 
 - 🏢 **MAE Reklam Ajansı**'nda Mid Web Developer
-- 🎮 **Ev Kurma Oyunu** (co-op PC oyunu) ve **Yapay Zeka Ofis Otomasyonu** üzerinde çalışıyorum
+- 🎮 **Ev Kurma Oyunu** (co-op PC oyunu), **Yapay Zeka Ofis Otomasyonu** ve **Event Studio** üzerinde çalışıyorum
 - 🌱 **React Native / Expo**, **Three.js** & **AI Entegrasyonları** ile derinleşiyorum
 - 🎯 **45+** proje: kurumsal siteler, e-ticaret, etkinlik ekranları, 3D, mobil uygulama ve oyunlar
-- 📱 **5 uygulama**: OurDay, Protocol, Cem Ecevit TV, HobbyShare, Photobooth (iPad)
+- 📱 **5 uygulama**: OurDay, Protocol, Cem Ecevit TV, HobbyShare, Photobooth v2 (iPad)
+- 📊 **Son işler**: Chimp Mailer (mail otomasyonu), MAE Ziyaretçi Paneli, Photobooth v2
 - ⚡ Piksel mükemmeliyetçisiyim, 1px bile fark ederim 👀
 
 ---
@@ -76,7 +77,7 @@ const bugra: Developer = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,bootstrap,jquery,threejs,nodejs,python,sqlite,mongodb,firebase&perline=14" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,bootstrap,jquery,threejs,nodejs,python,php,flask,sqlite,mongodb,firebase&perline=14" />
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps,ai,wordpress,webflow,unreal,androidstudio,apple,vercel&perline=12" />
 
@@ -95,6 +96,15 @@ const bugra: Developer = {
 ![iyzico](https://img.shields.io/badge/-iyzico-1E64FF?style=flat-square&logoColor=white)
 ![Resend](https://img.shields.io/badge/-Resend-000000?style=flat-square&logo=resend&logoColor=white)
 ![SEO](https://img.shields.io/badge/-SEO-47C5FB?style=flat-square&logo=google&logoColor=white)
+![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![SMTP / IMAP](https://img.shields.io/badge/-SMTP_%2F_IMAP-EA4335?style=flat-square&logo=gmail&logoColor=white)
+![PDF.js](https://img.shields.io/badge/-PDF.js-B30B00?style=flat-square)
+![SVG Animasyon](https://img.shields.io/badge/-SVG_Animasyon-FFB13B?style=flat-square&logo=svg&logoColor=black)
+![Mapbox](https://img.shields.io/badge/-Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white)
+![OpenStreetMap](https://img.shields.io/badge/-OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
+![Microsoft Clarity](https://img.shields.io/badge/-Microsoft_Clarity-0078D4?style=flat-square)
+![AirPrint / DNP Baskı](https://img.shields.io/badge/-AirPrint_%2F_DNP_Baskı-6c63ff?style=flat-square)
+![iPad Kiosk](https://img.shields.io/badge/-iPad_Kiosk-1f2233?style=flat-square&logo=apple&logoColor=white)
 
 </div>
 
@@ -128,6 +138,7 @@ const bugra: Developer = {
                           ┃  ✦ Three.js / WebGL ile 3D web deneyimleri
                           ┃  ✦ Etkinlik galerileri, 4K giriş ekranları, iPad photobooth
                           ┃  ✦ AI entegrasyonları & ödeme altyapıları
+                          ┃  ✦ PHP & Python ile yönetim panelleri, mail otomasyonu
                           ┃
 🟡 2023 — 2024            ┃  Junior Web Developer
                           ┃  MAE Reklam Ajansı · İstanbul
@@ -225,7 +236,7 @@ const bugra: Developer = {
 |---|---|
 | 🏗️ Proje | **45+** |
 | 📱 Uygulama & Oyun | **6** |
-| 🛠️ Kullanılan Teknoloji | **30+** |
+| 🛠️ Kullanılan Teknoloji | **60+** |
 | 📜 Sertifika | **8+** |
 | 🌍 Uluslararası Proje | **3+** |
 | ☕ Tüketilen Kahve | **∞** |
