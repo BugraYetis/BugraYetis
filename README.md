@@ -249,10 +249,10 @@ const bugra: Developer = {
 
 ```
 🎓 2023 — 2025   ┃  Bilgisayar Programcılığı (Ön Lisans)
-                  ┃  İstanbul Aydın Üniversitesi
+                  ┃  Atatürk Üniversitesi AÖF · Meslek Yüksekokulu
                   ┃
-🎓 2019 — 2023   ┃  Web Tasarım & Kodlama
-                  ┃  Mesleki ve Teknik Anadolu Lisesi
+🎓 2019 — 2023   ┃  Bilişim Teknolojileri
+                  ┃  Haydarpaşa MTAL · Lise
 ```
 
 ---
