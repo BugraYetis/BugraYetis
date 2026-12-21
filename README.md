@@ -15,7 +15,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,9,5&height=220&section=header&text=Buğra%20Yetiş&fontSize=65&fontColor=ffffff&fontAlignY=35&desc=Mid%20Web%20Developer%20%E2%9A%A1%20Grafik%20Tasarımcı&descAlignY=55&descSize=20&animation=twinkling" width="100%"/>
 
-<a href="https://bugrayetis.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=6C63FF&center=true&vCenter=true&repeat=true&width=720&height=50&lines=GSAP+%2B+React+%2B+React+Native+%3D+Web+%26+Mobile+Magic;40%2B+Proje+%C2%B7+3+Y%C4%B1l+Deneyim+%C2%B7+%C4%B0stanbul;Three.js+%C2%B7+WebGL+%C2%B7+Scroll+Animasyonlar%C4%B1;Mobil+Uygulamalar+%C2%B7+Oyunlar+%C2%B7+Otomasyon" alt="Typing SVG" /></a>
+<a href="https://bugrayetis.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=6C63FF&center=true&vCenter=true&repeat=true&width=720&height=50&lines=GSAP+%2B+React+%2B+React+Native+%3D+Web+%26+Mobile+Magic;45%2B+Proje+%C2%B7+3+Y%C4%B1l+Deneyim+%C2%B7+%C4%B0stanbul;Three.js+%C2%B7+WebGL+%C2%B7+Scroll+Animasyonlar%C4%B1;Mobil+Uygulamalar+%C2%B7+Oyunlar+%C2%B7+Otomasyon" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -66,7 +66,7 @@ const bugra: Developer = {
 - 🏢 **MAE Reklam Ajansı**'nda Mid Web Developer
 - 🎮 **Ev Kurma Oyunu** (co-op PC oyunu) ve **Yapay Zeka Ofis Otomasyonu** üzerinde çalışıyorum
 - 🌱 **React Native / Expo**, **Three.js** & **AI Entegrasyonları** ile derinleşiyorum
-- 🎯 **40+** proje: kurumsal siteler, e-ticaret, etkinlik ekranları, 3D, mobil uygulama ve oyunlar
+- 🎯 **45+** proje: kurumsal siteler, e-ticaret, etkinlik ekranları, 3D, mobil uygulama ve oyunlar
 - 📱 **5 uygulama**: OurDay, Protocol, Cem Ecevit TV, HobbyShare, Photobooth (iPad)
 - ⚡ Piksel mükemmeliyetçisiyim, 1px bile fark ederim 👀
 
@@ -223,7 +223,7 @@ const bugra: Developer = {
 
 | 📊 Rakamlarla Ben | |
 |---|---|
-| 🏗️ Tamamlanan Proje | **40+** |
+| 🏗️ Proje | **45+** |
 | 📱 Uygulama & Oyun | **6** |
 | 🛠️ Kullanılan Teknoloji | **30+** |
 | 📜 Sertifika | **8+** |
