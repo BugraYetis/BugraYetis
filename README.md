@@ -15,7 +15,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,9,5&height=220&section=header&text=Buğra%20Yetiş&fontSize=65&fontColor=ffffff&fontAlignY=35&desc=Mid%20Web%20Developer%20%E2%9A%A1%20Grafik%20Tasarımcı&descAlignY=55&descSize=20&animation=twinkling" width="100%"/>
 
-<a href="https://bugrayetis.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=6C63FF&center=true&vCenter=true&repeat=true&width=720&height=50&lines=GSAP+%2B+React+%2B+React+Native+%3D+Web+%26+Mobile+Magic;45%2B+Proje+%C2%B7+3+Y%C4%B1l+Deneyim+%C2%B7+%C4%B0stanbul;Three.js+%C2%B7+WebGL+%C2%B7+Scroll+Animasyonlar%C4%B1;Mobil+Uygulamalar+%C2%B7+Oyunlar+%C2%B7+Otomasyon" alt="Typing SVG" /></a>
+<a href="https://bugrayetis.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=6C63FF&center=true&vCenter=true&repeat=true&width=720&height=50&lines=GSAP+%2B+React+%2B+React+Native+%3D+Web+%26+Mobile+Magic;47%2B+Proje+%C2%B7+3+Y%C4%B1l+Deneyim+%C2%B7+%C4%B0stanbul;Three.js+%C2%B7+WebGL+%C2%B7+Scroll+Animasyonlar%C4%B1;Mobil+Uygulamalar+%C2%B7+Oyunlar+%C2%B7+Otomasyon" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -66,9 +66,10 @@ const bugra: Developer = {
 - 🏢 **MAE Reklam Ajansı**'nda Mid Web Developer
 - 🎮 **Ev Kurma Oyunu** (co-op PC oyunu), **Yapay Zeka Ofis Otomasyonu** ve **Event Studio** üzerinde çalışıyorum
 - 🌱 **React Native / Expo**, **Three.js** & **AI Entegrasyonları** ile derinleşiyorum
-- 🎯 **45+** proje: kurumsal siteler, e-ticaret, etkinlik ekranları, 3D, mobil uygulama ve oyunlar
+- 🎯 **47+** proje: kurumsal siteler, e-ticaret, etkinlik ekranları, 3D, mobil uygulama ve oyunlar
 - 📱 **5 uygulama**: OurDay, Protocol, Cem Ecevit TV, HobbyShare, Photobooth v2 (iPad)
-- 📊 **Son işler**: Chimp Mailer (mail otomasyonu), MAE Ziyaretçi Paneli, Photobooth v2
+- 📊 **Son işler**: Dijital Nişan Davetiyesi, MAE Prompter, Chimp Mailer (mail otomasyonu), MAE Ziyaretçi Paneli
+- 📷 **Etkinlik işleri**: çekim, fotoğraf düzenleme, ekran kurulumu ve ayarı, etkinliğe özel tasarım, web sayfası ve formlar
 - ⚡ Piksel mükemmeliyetçisiyim, 1px bile fark ederim 👀
 
 ---
@@ -186,6 +187,8 @@ const bugra: Developer = {
 
 ### Yeni Eklenenler
 
+<a href="https://bugrayetis.github.io/normal-mod#proje-nisan-davetiyesi"><img src="https://img.shields.io/badge/💍_Nişan_Davetiyesi-Animasyonlu_Davetiye-ff6584?style=for-the-badge" /></a>
+<a href="https://bugrayetis.github.io/normal-mod#proje-mae-prompter"><img src="https://img.shields.io/badge/🎙️_MAE_Prompter-Teleprompter-43e97b?style=for-the-badge" /></a>
 <a href="https://bugrayetis.github.io/normal-mod#proje-chimp"><img src="https://img.shields.io/badge/🐵_Chimp_Mailer-PDF'ten_Mail_Otomasyonu-6c63ff?style=for-the-badge" /></a>
 <a href="https://bugrayetis.github.io/normal-mod#proje-event-studio"><img src="https://img.shields.io/badge/📸_Event_Studio-AI_Fotoğraf_Otomasyonu_·_Yapımda-ff6584?style=for-the-badge" /></a>
 <a href="https://bugrayetis.github.io/normal-mod#proje-mae-panel"><img src="https://img.shields.io/badge/📊_MAE_Ziyaretçi_Paneli-Site_Analizi-43e97b?style=for-the-badge" /></a>
@@ -234,7 +237,7 @@ const bugra: Developer = {
 
 | 📊 Rakamlarla Ben | |
 |---|---|
-| 🏗️ Proje | **45+** |
+| 🏗️ Proje | **47+** |
 | 📱 Uygulama & Oyun | **6** |
 | 🛠️ Kullanılan Teknoloji | **60+** |
 | 📜 Sertifika | **8+** |
